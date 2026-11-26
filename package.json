@@ -1,0 +1,55 @@
+{
+  "name": "dsh-promo-card",
+  "version": "0.1.0",
+  "description": "Turn a plugin release into a ready-to-post promo kit: a short Xiaohongshu-style title, plain-language body, hashtags, and a self-contained 1080x1440 HTML cover. Deterministic templates, offline, zero runtime dependencies. | 把插件发布变成可发布的推广套件：小红书风格标题、通俗文案、话题标签，以及自包含的 1080x1440 HTML 封面。确定性模板、离线、零运行时依赖。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib/**/*.js",
+    "scripts/smoke.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "promotion",
+    "xiaohongshu",
+    "cover",
+    "release",
+    "offline",
+    "deterministic"
+  ],
+  "license": "MIT",
+  "author": "Daphne999",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daphne999/dsh-promo-card.git"
+  },
+  "homepage": "https://github.com/Daphne999/dsh-promo-card#readme",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "check": "node --check lib/index.js"
+  }
+}

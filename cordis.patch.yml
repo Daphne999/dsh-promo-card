@@ -1,0 +1,6 @@
+# dsh-promo-card bundle patch: inserts the plugin row into the profile roster.
+# Host-only, two tools, no network and no model: it turns plugin metadata into
+# a promo title/body/hashtags plus a self-contained HTML cover.
+- insert:
+    - id: dsh-promo-card
+      name: dsh-promo-card
